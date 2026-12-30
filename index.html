@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="A calm, organized workspace for Model United Nations preparation.">
+  <title>Delegate Desk — Conference workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Delegate Desk home">
+        <span class="brand-mark">DD</span>
+        <span><strong>DELEGATE DESK</strong><small>PREPARATION WORKSPACE</small></span>
+      </a>
+      <div class="workspace-label">YOUR WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="overview"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-link" data-view="research"><span class="nav-icon">⌕</span> Topic research</button>
+        <button class="nav-link" data-view="countries"><span class="nav-icon">◎</span> Country briefings</button>
+        <button class="nav-link" data-view="committees"><span class="nav-icon">▤</span> Committees</button>
+        <button class="nav-link" data-view="position"><span class="nav-icon">✎</span> Position paper</button>
+        <button class="nav-link" data-view="notes"><span class="nav-icon">▧</span> Notes & sources</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-date"><span class="status-dot"></span> YOUR NEXT CONFERENCE</div>
+        <strong>Spring MUN 2027</strong>
+        <span>18–20 March · 12 days to go</span>
+        <button class="sidebar-link" data-view="committees">View conference details <span>↗</span></button>
+        <div class="profile">
+          <div class="avatar">PY</div>
+          <div><strong>Priyansh Yadav</strong><small>Delegate workspace</small></div>
+          <span class="profile-menu">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb">WORKSPACE <span>/</span> <strong id="pageName">Overview</strong></div>
+        <div class="topbar-right"><span class="conference-pill"><i></i> SPRING MUN 2027</span><button class="help-button" aria-label="Help">?</button></div>
+      </header>
+
+      <section class="view active" id="view-overview">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="gold-line"></span> WEDNESDAY, 4 MARCH 2027</div>
+            <h1>Your next committee<br><em>starts here.</em></h1>
+            <p class="intro">A clear desk for the research, sources, and ideas you’ll take into the room.</p>
+          </div>
+          <div class="conference-card">
+            <div class="card-kicker">UP NEXT <span>12 DAYS</span></div>
+            <h2>United Nations<br>Environment Programme</h2>
+            <div class="conference-divider"></div>
+            <div class="assignment"><span class="flag">🇮🇳</span><div><small>REPRESENTING</small><strong>Republic of India</strong></div><button data-view="countries" aria-label="Open country briefing">↗</button></div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><span class="eyebrow">YOUR PREPARATION</span><h2>Progress, at a glance</h2></div><button class="text-action" data-view="committees">Conference details <span>↗</span></button></div>
+        <div class="progress-card">
+          <div class="progress-summary"><div class="progress-ring"><span>62<small>%</small></span></div><div><strong>Good momentum.</strong><p>Three of five preparation steps are underway.</p></div></div>
+          <div class="progress-steps">
+            <button class="step done" data-view="research"><span class="step-check">✓</span><span><strong>Understand the agenda</strong><small>Topic overview saved</small></span><b>DONE</b></button>
+            <button class="step done" data-view="countries"><span class="step-check">✓</span><span><strong>Research your country</strong><small>India briefing ready</small></span><b>DONE</b></button>
+            <button class="step current" data-view="research"><span class="step-number">03</span><span><strong>Build your evidence base</strong><small>4 sources saved · aim for 6</small></span><b>IN PROGRESS</b></button>
+            <button class="step" data-view="position"><span class="step-number">04</span><span><strong>Draft your position paper</strong><small>Outline not started</small></span><b>UP NEXT</b></button>
+          </div>
+        </div>
+
+        <div class="section-heading lower-heading"><div><span class="eyebrow">COMMITTEE BRIEF</span><h2>The question on the table</h2></div><button class="text-action" data-view="research">Open research room <span>↗</span></button></div>
+        <article class="agenda-card">
+          <div class="agenda-index">AGENDA<br><strong>01</strong></div>
+          <div class="agenda-copy"><div class="tag-row"><span class="tag">UNEP</span><span class="tag muted-tag">ENVIRONMENT</span><span class="tag muted-tag">ACTIVE TOPIC</span></div><h3>Addressing plastic pollution in marine ecosystems</h3><p>Explore international frameworks, national commitments, and practical paths toward reducing plastic waste in our oceans.</p><div class="agenda-meta"><span>◷ Last opened yesterday</span><span>⌑ 4 saved sources</span></div></div>
+          <button class="round-arrow" data-view="research" aria-label="Open agenda research">↗</button>
+          <div class="agenda-watermark">01</div>
+        </article>
+
+        <div class="section-heading lower-heading"><div><span class="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h2>On your desk</h2></div><button class="text-action" data-view="notes">All notes & sources <span>↗</span></button></div>
+        <div class="desk-grid">
+          <button class="desk-card" data-view="notes"><span class="desk-icon">▤</span><span class="desk-type">SOURCE · UNEP</span><strong>From pollution to solution: a global assessment</strong><small>Saved 2 days ago <span>↗</span></small></button>
+          <button class="desk-card" data-view="position"><span class="desk-icon">✎</span><span class="desk-type">DRAFT · POSITION PAPER</span><strong>India’s approach to marine plastics</strong><small>Outline · 3 sections <span>↗</span></small></button>
+          <button class="desk-card add-card" data-view="research"><span class="add-icon">＋</span><strong>Make room for a new idea</strong><small>Search your agenda topic</small></button>
+        </div>
+        <footer class="footer-note">A good delegate arrives prepared. A great one knows where their evidence came from.</footer>
+      </section>
+
+      <section class="view inner-view" id="view-research">
+        <div class="inner-header"><span class="eyebrow">RESEARCH ROOM · UNEP</span><h1>Follow the <em>evidence.</em></h1><p>Search your agenda and keep useful sources connected to your preparation.</p></div>
+        <div class="search-panel"><label for="topicSearch">SEARCH YOUR AGENDA</label><div class="search-input-row"><input id="topicSearch" placeholder="Try “plastic pollution treaty”"><button id="searchButton">Search <span>↗</span></button></div><div class="topic-chips"><button>Global plastics treaty</button><button>Marine biodiversity</button><button>India waste policy</button></div></div>
+        <div class="section-heading"><div><span class="eyebrow">START WITH THESE</span><h2>Research paths</h2></div></div>
+        <div class="research-grid"><article class="research-card"><span class="research-symbol">§</span><small>INTERNATIONAL FRAMEWORK</small><h3>What has the UN already agreed?</h3><p>Find resolutions, treaties, and committee work relevant to your agenda.</p><button class="text-action" data-message="UN document search is ready to connect to your search function.">Explore documents ↗</button></article><article class="research-card"><span class="research-symbol">◎</span><small>COUNTRY POSITION</small><h3>Where does India stand?</h3><p>Build a sourced briefing from official policy and public statements.</p><button class="text-action" data-view="countries">Open briefing ↗</button></article><article class="research-card"><span class="research-symbol">↔</span><small>NEGOTIATION MAP</small><h3>Who might work with you?</h3><p>Compare national priorities and find areas for practical cooperation.</p><button class="text-action" data-view="countries">Compare countries ↗</button></article></div>
+        <div id="searchNotice" class="notice" aria-live="polite"></div>
+      </section>
+
+      <section class="view inner-view" id="view-countries">
+        <div class="inner-header"><span class="eyebrow">COUNTRY INTELLIGENCE</span><h1>Know your <em>position.</em></h1><p>Prepare your country’s case with context, priorities, and evidence.</p></div>
+        <div class="country-hero"><div class="country-flag">🇮🇳</div><div><span class="eyebrow">YOUR ASSIGNED COUNTRY · UNEP</span><h2>Republic of India</h2><p>Briefing for: Plastic pollution in marine ecosystems</p></div><span class="country-ready"><i></i> BRIEFING STARTED</span></div>
+        <div class="country-grid"><article class="research-card"><small>CORE PRIORITY</small><h3>Development with responsibility</h3><p>Frame proposals around sustainable development, national capacity, and fair access to technology.</p></article><article class="research-card"><small>USEFUL ANGLE</small><h3>Domestic action, global cooperation</h3><p>Connect national waste-management efforts with international funding and technical support.</p></article><article class="research-card"><small>TO VERIFY</small><h3>Bring the primary sources</h3><p>Add official statements and policy documents before treating a position summary as evidence.</p></article></div>
+        <div class="section-heading"><div><span class="eyebrow">NEXT STEP</span><h2>Put India in conversation</h2></div></div>
+        <div class="compare-strip"><span>Compare India with another delegation</span><button class="outline-button" data-message="Country comparison can be connected to the comparison tool next.">Choose a country <span>＋</span></button></div>
+      </section>
+
+      <section class="view inner-view" id="view-committees">
+        <div class="inner-header"><span class="eyebrow">CONFERENCE DETAILS</span><h1>Your room. Your <em>mandate.</em></h1><p>Keep the practical details of your conference close to your research.</p></div>
+        <div class="country-hero"><div class="country-flag">🌐</div><div><span class="eyebrow">18–20 MARCH 2027</span><h2>Spring MUN 2027</h2><p>United Nations Environment Programme · Delegate: Priyansh Yadav</p></div><span class="country-ready"><i></i> 12 DAYS TO GO</span></div>
+        <div class="section-heading"><div><span class="eyebrow">YOUR COMMITTEE</span><h2>UN Environment Programme</h2></div></div>
+        <div class="agenda-card compact-agenda"><div class="agenda-index">TOPIC<br><strong>01</strong></div><div class="agenda-copy"><h3>Addressing plastic pollution in marine ecosystems</h3><p>Prepare policy options that balance environmental urgency with equitable implementation.</p></div></div>
+        <div class="section-heading"><div><span class="eyebrow">PREP CHECKLIST</span><h2>Small steps, solid preparation</h2></div></div>
+        <div class="checklist"><label><input type="checkbox" checked> Read the topic guide</label><label><input type="checkbox" checked> Review your country’s position</label><label><input type="checkbox"> Collect at least six credible sources</label><label><input type="checkbox"> Finish a position-paper draft</label><label><input type="checkbox"> Prepare your opening speech</label></div>
+      </section>
+
+      <section class="view inner-view" id="view-position">
+        <div class="inner-header"><span class="eyebrow">POSITION PAPER STUDIO</span><h1>Make your case <em>clearly.</em></h1><p>Build an outline from your country’s position and the evidence you trust.</p></div>
+        <div class="paper-sheet"><div class="paper-top"><span>SPRING MUN 2027 · UNEP</span><span>WORKING OUTLINE</span></div><h2>Republic of India</h2><h3>Addressing plastic pollution in marine ecosystems</h3><div class="paper-section"><span>01</span><div><strong>Issue & committee context</strong><p>Describe the scale of the issue and why it belongs in this committee.</p><textarea placeholder="Add your notes for this section…"></textarea></div></div><div class="paper-section"><span>02</span><div><strong>Country policy & past action</strong><p>Use official policy, national action, and relevant international commitments.</p><textarea placeholder="Add your notes for this section…"></textarea></div></div><div class="paper-section"><span>03</span><div><strong>Proposed solutions</strong><p>Set out practical steps your delegation would support.</p><textarea placeholder="Add your notes for this section…"></textarea></div></div><button class="primary-button" id="saveDraft">Save outline <span>↗</span></button><span class="save-status" id="saveStatus" aria-live="polite"></span></div>
+      </section>
+
+      <section class="view inner-view" id="view-notes">
+        <div class="inner-header"><span class="eyebrow">YOUR RESEARCH LIBRARY</span><h1>Keep the <em>receipts.</em></h1><p>Sources and notes that support your preparation, all in one place.</p></div>
+        <div class="source-list"><article class="source-row"><span class="source-type">UN REPORT</span><div><h3>From pollution to solution: a global assessment</h3><p>United Nations Environment Programme · Saved 2 days ago</p></div><button aria-label="Open source">↗</button></article><article class="source-row"><span class="source-type">TREATY</span><div><h3>United Nations Convention on the Law of the Sea</h3><p>United Nations · Marine environment provisions</p></div><button aria-label="Open source">↗</button></article><article class="source-row"><span class="source-type">NOTE</span><div><h3>Questions for my opening speech</h3><p>Three talking points · Updated yesterday</p></div><button aria-label="Open note">↗</button></article></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
