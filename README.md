@@ -1,29 +1,33 @@
 # Delegate Desk
 
-A lightweight MUN preparation workspace inspired by the calm, structured feel of a diplomatic briefing room.
+A lightweight Model United Nations preparation workspace with a diplomatic briefing-room visual direction.
 
-## Frontend
+## Architecture
 
-The first version is a static single-page app built with HTML, CSS, and vanilla JavaScript.
+Delegate Desk follows the reference project's lightweight architecture:
 
-- `index.html` — dashboard and research views
-- `styles.css` — responsive navy, ivory, and gold visual system
-- `script.js` — view navigation, topic search feedback, saved position-paper notes, and checklist state
+- Static single-page frontend: `index.html`, `styles.css`, and `script.js`
+- Netlify deploy configuration: `netlify.toml`
+- Server-side functions: `netlify/functions/` for API calls, keeping provider keys out of browser code
+- Browser storage: `localStorage` for the position-paper outline and checklist state
 
-Open `index.html` directly in a browser for a local preview. There is no build step.
+The Gemini function is available at `/.netlify/functions/gemini`. It accepts a JSON POST body with a `prompt` string and requires `GEMINI_API_KEY` and `GEMINI_MODEL` in Netlify environment variables. The UI does not call this function yet; current research and country briefing content is sample data.
 
-## Current experience
+## Frontend views
 
 - Conference overview and preparation progress
 - Topic research room
 - Country briefing
 - Committee details and checklist
-- Position-paper outline saved in the browser
-- Notes and source library view
-- Responsive sidebar navigation for smaller screens
+- Position-paper outline
+- Notes and source library
 
-The current research and country information is sample UI content. Search results and AI-generated research are not connected yet. Keep API credentials in server-side Netlify Functions when those integrations are added; do not place secret keys in browser JavaScript.
+## Local preview
+
+Open `index.html` in a browser. The static frontend has no build step. Netlify Functions require the Netlify CLI or a Netlify deployment to run locally.
 
 ## Deploy
 
-Connect this repository to Netlify. For this static frontend, leave the build command empty and publish the repository root.
+Connect this repository to Netlify. The included `netlify.toml` sets the publish directory to the repository root and the functions directory to `netlify/functions`. Add `GEMINI_API_KEY` and `GEMINI_MODEL` under Netlify environment variables before using the Gemini endpoint.
+
+Never put API keys in `script.js` or other public frontend files.
